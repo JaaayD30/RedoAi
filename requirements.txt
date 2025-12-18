@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+pillow
+numpy
+torch
+torchvision
+sentence-transformers
+faiss-cpu
+transformers
+accelerate
+bitsandbytes
